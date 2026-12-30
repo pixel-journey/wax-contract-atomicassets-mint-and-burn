@@ -1,0 +1,13 @@
+{
+  "name": "wax-contract-atomicassets-mint-and-burn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational WAX AtomicAssets mint/transfer/mutable/burn contract",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
