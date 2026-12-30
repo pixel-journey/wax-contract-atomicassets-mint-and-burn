@@ -25,7 +25,9 @@ Companion TypeScript previews live in [wax-atomic-template-and-schema-explorer](
 | `contracts/src/lifecycle.cpp` | Educational contract skeleton |
 | `contracts/include/` | Pure helpers if extracted |
 | `docs/` | Action notes and notification patterns |
-| `test/` | Node invariant mirrors (when added) |
+| `test/notify.test.mjs` | Host mirror of the notify gate |
+
+A transfer to `bob` is ignored when this contract is `life`. A transfer to `life` is `seen`, which is not ownership. The mint tuple always sends an empty `tokens_to_back`. [docs/SEEN-IS-NOT-OWNED.md](docs/SEEN-IS-NOT-OWNED.md). `npm test` runs the host mirror. The C++ is still uncompiled.
 
 ## Related
 
